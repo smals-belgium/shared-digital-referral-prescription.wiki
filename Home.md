@@ -1,1 +1,1 @@
-Welcome to the shared-digital-referral-prescription wiki!
+* [Frequently Asked Question for Integrators](https://github.com/smals-belgium/shared-digital-referral-prescription/wiki/Frequently-Asked-Questions-(FAQ)-for-Integrators)
