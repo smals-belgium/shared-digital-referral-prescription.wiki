@@ -10,7 +10,7 @@ This page gathers the most frequent questions and answers to help integrators du
 Can authentication with Digital Referral Prescription works with a confidential client?
 
 **Answer:**  
-No, only Public Client is working in UHMEP integration (cfr. Integration Guide, page 15).
+No, only Public Client is working in UHMEP integration (cfr. [Integration Guide](https://github.com/smals-belgium/shared-digital-referral-prescription/blob/master/UHMEP_Integration_guide_1.9.pdf)).
 ***
 
 ### Title: SSO
@@ -28,7 +28,9 @@ No, SSO with the WebApp is not possible with the current web application (1.10.1
 Is M2M authentication available for API & Web Components?
 
 **Answer:**  
-No, M2M Authentication is not yet possible. Requirement under refinement with RIZIV/INAMI to provide this functionality. The Circle of Trust (COT) concept will be applied to organizations wishing to connect with the organization's certificate.
+* No, M2M Authentication is not yet possible. 
+* Requirement under refinement with RIZIV/INAMI to provide this functionality. 
+* The Circle of Trust (COT) concept will be applied to organizations wishing to connect with the organization's certificate.
 
 ***
 
@@ -40,17 +42,16 @@ Will it be possible to send parameters (links) from our software to the web appl
 
 **Answer:**  
 * Using the web application only the SSIN can be send using the URL. 
-* However, using the webComponent more parameter can be sent. Cfr documentation 
+* However, using the webComponent more parameter can be sent. [cfr.Web Component documentation](https://github.com/smals-belgium/shared-referral-prescription-webcomponent) 
 * For information, the webapp was not developed for this use, which is why web components and API are available to allow more automated integration into your interface.
 
 ***
 
 ### Title: CSS
 **Question:**  
-We have integrated the provided CSS files but are encountering several display issues. Have any recent updates or fixes been applied on your side? If so, could you please let us know where we can find the most recent version?
-
+Is the current Web Component CSS final?
 **Answer:**  
-Next version includes CSS fixes. Styles will evolve with new guidelines and UI style guide.
+Next version will include CSS fixes. Styles will evolve with new guidelines and UI style guide.
 
 ***
 
