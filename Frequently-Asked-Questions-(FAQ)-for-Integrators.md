@@ -5,13 +5,6 @@ This page gathers the most frequent questions and answers to help integrators du
 
 ---
 ## 📅 Authentication & Access
-### Title: Confidential client
-**Question:**  
-Can authentication with Digital Referral Prescription works with a confidential client?
-
-**Answer:**  
-No, only Public Client is working in UHMEP integration (cfr. [Integration Guide](https://github.com/smals-belgium/shared-digital-referral-prescription/blob/master/UHMEP_Integration_guide_1.9.pdf)).
-***
 
 ### Title: SSO
 **Question:**  
